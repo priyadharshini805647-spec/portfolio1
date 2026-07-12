@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Priyadharshini R | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#312e81,#9333ea,#ec4899);
+background-size:400% 400%;
+animation:gradientBG 15s ease infinite;
+color:white;
+overflow-x:hidden;
+}
+
+@keyframes gradientBG{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+body::before{
+content:"";
+position:fixed;
+width:500px;
+height:500px;
+background:rgba(255,255,255,.08);
+border-radius:50%;
+top:-150px;
+left:-100px;
+filter:blur(80px);
+}
+
+body::after{
+content:"";
+position:fixed;
+width:400px;
+height:400px;
+background:rgba(255,255,255,.06);
+bottom:-150px;
+right:-100px;
+border-radius:50%;
+filter:blur(80px);
+}
+
+nav{
+position:fixed;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(12px);
+z-index:1000;
+}
+
+nav h2{
+font-size:26px;
+font-weight:700;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+transition:.3s;
+font-weight:500;
+}
+
+nav a:hover{
+color:#ffd369;
+}
+
+section{
+padding:100px 8%;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:15px;
+}
+
+.hero h3{
+font-size:28px;
+color:#ffd369;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:750px;
+margin:auto;
+line-height:1.8;
+font-size:18px;
+}
+
+.btns{
+margin-top:35px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 28px;
+margin:10px;
+border-radius:30px;
+background:white;
+color:#4f46e5;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+background:#ffd369;
+color:black;
+}
+
+.title{
+text-align:center;
+font-size:38px;
+margin-bottom:50px;
+}
+
+.glass{
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(12px);
+border-radius:20px;
+padding:30px;
+box-shadow:0 8px 25px rgba(0,0,0,.25);
+transition:.4s;
+}
+
+.glass:hover{
+transform:translateY(-8px);
+}
+
+.timeline{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.skill{
+background:rgba(255,255,255,.12);
+padding:18px;
+border-radius:15px;
+}
+
+.bar{
+width:100%;
+height:8px;
+background:#ddd;
+border-radius:10px;
+margin-top:10px;
+overflow:hidden;
+}
+
+.fill{
+height:100%;
+background:#ffd369;
+border-radius:10px;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.project h3{
+margin-bottom:12px;
+}
+
+.project p{
+line-height:1.7;
+}
+
+.highlight{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.highlight div{
+padding:25px;
+background:rgba(255,255,255,.12);
+border-radius:18px;
+}
+
+.contact{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.contact-box{
+padding:30px;
+background:rgba(255,255,255,.12);
+border-radius:20px;
+}
+
+.icons{
+margin-top:20px;
+font-size:26px;
+}
+
+.icons a{
+text-decoration:none;
+margin-right:18px;
+color:white;
+transition:.3s;
+}
+
+.icons a:hover{
+color:#ffd369;
+}
+
+footer{
+padding:30px;
+text-align:center;
+background:rgba(0,0,0,.2);
+margin-top:50px;
+}
+
+.top-btn{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#ffd369;
+color:black;
+padding:12px 15px;
+border-radius:50%;
+text-decoration:none;
+font-size:22px;
+font-weight:bold;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+.hero h3{
+font-size:22px;
+}
+
+nav{
+flex-direction:column;
+gap:10px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<h2>Portfolio</h2>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero" id="home">
+
+<div>
+
+<h1>Priyadharshini R</h1>
+
+<h3>Aspiring IT Professional | Web Developer | Tech Enthusiast</h3>
+
+<p>
+Passionate about technology, software development, and creating user-friendly digital experiences. Dedicated to continuous learning, innovation, and building impactful web applications.
+</p>
+
+<div class="btns">
+
+<a href="#projects" class="btn">View Projects</a>
+
+<a href="#contact" class="btn">Contact Me</a>
+
+<a href="#" class="btn" download>Download Resume</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="glass">
+
+<p style="line-height:2;">
+I am a motivated and enthusiastic B.Tech Information Technology graduate with a strong interest in Web Development, Software Engineering, and Problem Solving. I enjoy learning modern technologies and creating responsive, user-friendly applications. My strengths include quick learning, adaptability, teamwork, creativity, and excellent communication skills.
+</p>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2 class="title">Education</h2>
+
+<div class="timeline">
+
+<div class="glass">
+
+<h3>B.Tech in Information Technology</h3>
+
+<p>Focused on programming, web technologies, software engineering, databases, and problem solving.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">Skills</h2>
+
+<div class="skills">
+
+<div class="skill">HTML<div class="bar"><div class="fill" style="width:95%"></div></div></div>
+
+<div class="skill">CSS<div class="bar"><div class="fill" style="width:92%"></div></div></div>
+
+<div class="skill">JavaScript<div class="bar"><div class="fill" style="width:85%"></div></div></div>
+
+<div class="skill">React<div class="bar"><div class="fill" style="width:80%"></div></div></div>
+
+<div class="skill">Python<div class="bar"><div class="fill" style="width:88%"></div></div></div>
+
+<div class="skill">Java<div class="bar"><div class="fill" style="width:82%"></div></div></div>
+
+<div class="skill">SQL<div class="bar"><div class="fill" style="width:84%"></div></div></div>
+
+<div class="skill">Git & GitHub<div class="bar"><div class="fill" style="width:80%"></div></div></div>
+
+<div class="skill">UI/UX Basics<div class="bar"><div class="fill" style="width:78%"></div></div></div>
+
+<div class="skill">Problem Solving<div class="bar"><div class="fill" style="width:90%"></div></div></div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="projects">
+
+<div class="glass project">
+
+<h3>Student Management System</h3>
+
+<p>
+A web application to manage student records, attendance, performance, and academic details efficiently.
+</p>
+
+<b>Technologies:</b>
+
+<p>HTML, CSS, JavaScript, SQL</p>
+
+</div>
+
+<div class="glass project">
+
+<h3>Online Portfolio Website</h3>
+
+<p>
+A modern responsive personal portfolio showcasing skills, education, achievements, and projects.
+</p>
+
+<b>Technologies:</b>
+
+<p>HTML, CSS, JavaScript</p>
+
+</div>
+
+<div class="glass project">
+
+<h3>Smart Task Planner</h3>
+
+<p>
+Task management application for organizing schedules, improving productivity, and tracking daily goals.
+</p>
+
+<b>Technologies:</b>
+
+<p>React, CSS, JavaScript</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Achievements</h2>
+
+<div class="highlight">
+
+<div>✔ Built responsive web interfaces</div>
+
+<div>✔ Strong foundation in programming & databases</div>
+
+<div>✔ Passionate about emerging technologies</div>
+
+<div>✔ Good communication & teamwork skills</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<div class="contact">
+
+<div class="contact-box">
+
+<h3>Priyadharshini R</h3>
+
+<p>📧 priyadharshini805647@gmail.com</p>
+
+<p>📍 India</p>
+
+<div class="icons">
+
+<a href="#">📧</a>
+
+<a href="#">💼</a>
+
+<a href="#">💻</a>
+
+<a href="#">📍</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Priyadharshini R | Designed with ❤️
+
+</footer>
+
+<a href="#home" class="top-btn">↑</a>
+
+</body>
+</html>
